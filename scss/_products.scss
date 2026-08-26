@@ -1,0 +1,45 @@
+@use 'variables' as *;
+
+.products {
+    margin-top: $spacing-xlarge;
+    display: grid;
+    grid-template-columns: repeat($product-grid-columns, 32.66%);
+    column-gap: $grid-gap-column;
+    row-gap: $grid-gap-row;
+    width: 100%;
+
+    @media screen and (max-width: $breakpoint-tablet) {
+        grid-template-columns: repeat($product-grid-tablet, 48.5%);
+        column-gap: $grid-gap-tablet;
+    }
+
+    @media screen and (max-width: $breakpoint-mobile) {
+        display: block;
+    }
+}
+
+.product-item {
+    img {
+        width: 100%;
+        border-radius: $border-radius-large;
+    }
+
+    @media screen and (max-width: $breakpoint-mobile) {
+        margin-bottom: $spacing-xxlarge;
+    }
+}
+
+.product-button {
+    display: block;
+    background-color: $success-color;
+    color: $text-color-light;
+    text-align: center;
+    padding: $spacing-small 0;
+    border-radius: $border-radius-medium;
+    margin-top: $spacing-small;
+    text-decoration: none;
+
+    &:hover {
+        background-color: $success-color-hover;
+    }
+}

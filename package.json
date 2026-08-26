@@ -1,0 +1,11 @@
+{
+  "name": "projeto-sass",
+  "version": "1.0.0",
+  "description": "Projeto com SASS",
+  "scripts": {
+    "scss": "sass --watch scss:css"
+  },
+  "devDependencies": {
+    "sass": "^1.69.0"
+  }
+}

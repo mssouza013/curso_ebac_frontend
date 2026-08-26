@@ -1,0 +1,29 @@
+@use 'variables' as *;
+
+header {
+    background-color: $primary-color;
+    position: sticky;
+    top: 0;
+    left: 0;
+
+    .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: $spacing-medium 0;
+    }
+}
+
+.menu {
+    display: flex;
+
+    li {
+        font-weight: bold;
+        margin-left: $spacing-large;
+
+        a {
+            color: $text-color-light;
+            text-decoration: none;
+        }
+    }
+}
