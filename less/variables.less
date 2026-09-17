@@ -1,0 +1,22 @@
+// Cores
+@color-bg: #f5f6fa;
+@color-text: #182c61;
+@color-white: #fff;
+
+// Mapa de cores por rede social (usado em content.less via each())
+@social-colors: {
+    github: #24292e;
+    instagram: #e1306c;
+    linkedin: #0077b5;
+    mail: #ea4335;
+};
+
+// Tipografia
+@font-family-base: Roboto, sans-serif;
+
+// Breakpoints
+@breakpoint-mobile: 767px;
+
+// Escaping: monta a expressão da media query como string literal,
+// evitando que o LESS tente interpretar/validar o conteúdo.
+@media-mobile: ~"screen and (max-width: @{breakpoint-mobile})";

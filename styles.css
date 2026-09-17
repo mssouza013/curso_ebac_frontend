@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Roboto, sans-serif;
+}
+li {
+  list-style: none;
+}
+body {
+  background-color: #f5f6fa;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container {
+  max-width: 480px;
+  width: 100%;
+  text-align: center;
+  padding: 24px;
+}
+.profile-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #182c61;
+}
+.profile-bio {
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #182c61;
+}
+.title-link {
+  display: inline-block;
+  margin-top: 24px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #182c61;
+  text-decoration: none;
+}
+.title-link:hover {
+  text-decoration: underline;
+}
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+.social-icons__item a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #182c61;
+  transition: background-color 0.2s ease-in-out;
+}
+.social-icons__item img {
+  width: 22px;
+  height: 22px;
+}
+.social-icons__item.social-icons__item--github a:hover {
+  background-color: #24292e;
+}
+.social-icons__item.social-icons__item--instagram a:hover {
+  background-color: #e1306c;
+}
+.social-icons__item.social-icons__item--linkedin a:hover {
+  background-color: #0077b5;
+}
+.social-icons__item.social-icons__item--mail a:hover {
+  background-color: #ea4335;
+}
+@media screen and (max-width: 767px) {
+  .title-link {
+    font-size: 20px;
+  }
+  .social-icons {
+    gap: 12px;
+  }
+  .social-icons__item a {
+    width: 40px;
+    height: 40px;
+  }
+}

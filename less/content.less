@@ -1,0 +1,62 @@
+@import "variables";
+
+.profile-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid @color-text;
+}
+
+.profile-bio {
+    margin-top: 16px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: @color-text;
+}
+
+.title-link {
+    display: inline-block;
+    margin-top: 24px;
+    font-size: 24px;
+    font-weight: bold;
+    color: @color-text;
+    text-decoration: none;
+
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 32px;
+
+    &__item {
+        a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background-color: @color-text;
+            transition: background-color 0.2s ease-in-out;
+        }
+
+        img {
+            width: 22px;
+            height: 22px;
+        }
+    }
+}
+
+// Percorre o mapa @social-colors e aplica a cor de cada rede social
+// no hover do respectivo ícone, usando escaping (@{key}) no seletor.
+each(@social-colors, {
+    .social-icons__item.social-icons__item--@{key} a:hover {
+        background-color: @value;
+    }
+});
