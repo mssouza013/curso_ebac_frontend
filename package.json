@@ -1,0 +1,24 @@
+{
+  "name": "exercicio_ajax",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "parcel src/index.html --dist-dir .temp-dev",
+    "build": "gulp",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.4",
+    "gulp": "^5.0.1",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-htmlmin": "^5.0.1",
+    "gulp-replace": "^1.1.4",
+    "gulp-sass": "^6.0.1",
+    "gulp-uglify": "^3.0.2",
+    "parcel": "^2.16.4",
+    "sass": "^1.97.3"
+  }
+}
